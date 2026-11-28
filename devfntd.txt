@@ -914,7 +914,7 @@
         "Rarity": "Mythic",
         "PlacePrice": 10000,
         "Offset": 0,
-        "Max": 3,
+        "Max": 2,
         "hitboxOffset": {
             "X": 0,
             "Y": 0,
@@ -992,7 +992,7 @@
         "Rarity": "Mythic",
         "PlacePrice": 4000,
         "Offset": -2,
-        "Max": 3,
+        "Max": 2,
         "hitboxOffset": {
             "X": 0,
             "Y": 0,
@@ -1148,7 +1148,7 @@
         "Rarity": "Epic",
         "PlacePrice": 1250,
         "Offset": 0,
-        "Max": 3,
+        "Max": 2,
         "hitboxOffset": {
             "X": 0,
             "Y": 0,
@@ -1187,7 +1187,7 @@
         "Rarity": "Uncommon",
         "PlacePrice": 300,
         "Offset": 0,
-        "Max": 8,
+        "Max": 5,
         "hitboxOffset": {
             "X": 0,
             "Y": 0,
@@ -1380,25 +1380,25 @@
             {
                 "Price": 0,
                 "Range": 15,
-                "Damage": 50,
+                "Damage": 40,
                 "Cooldown": 0.5
             },
             {
                 "Price": 700,
                 "Range": 16,
-                "Damage": 60,
+                "Damage": 50,
                 "Cooldown": 0.45
             },
             {
                 "Price": 800,
                 "Range": 17,
-                "Damage": 75,
+                "Damage": 60,
                 "Cooldown": 0.4
             },
             {
                 "Price": 1000,
                 "Range": 20,
-                "Damage": 100,
+                "Damage": 75,
                 "Cooldown": 0.4
             }
         ]
@@ -1487,7 +1487,7 @@
         "Rarity": "Nightmare",
         "PlacePrice": 20000,
         "Offset": 0.7,
-        "Max": 3,
+        "Max": 2,
         "hitboxOffset": {
             "X": 0,
             "Y": 0,
