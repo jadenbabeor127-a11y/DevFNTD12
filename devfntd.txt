@@ -924,25 +924,25 @@
             {
                 "Price": 0,
                 "Range": 18,
-                "Damage": 40,
+                "Damage": 20,
                 "Cooldown": 0.05
             },
             {
                 "Price": 15000,
                 "Range": 20,
-                "Damage": 60,
+                "Damage": 25,
                 "Cooldown": 0.05
             },
             {
                 "Price": 25000,
                 "Range": 23,
-                "Damage": 80,
+                "Damage": 30,
                 "Cooldown": 0.05
             },
             {
                 "Price": 35000,
                 "Range": 26,
-                "Damage": 100,
+                "Damage": 35,
                 "Cooldown": 0.05
             }
         ]
@@ -963,26 +963,26 @@
             {
                 "Price": 0,
                 "Range": 20,
-                "Damage": 300,
+                "Damage": 200,
                 "Cooldown": 0.9
             },
             {
                 "Price": 20000,
                 "Range": 23,
-                "Damage": 500,
-                "Cooldown": 0.7
+                "Damage": 400,
+                "Cooldown": 0.9
             },
             {
                 "Price": 25000,
                 "Range": 26,
-                "Damage": 800,
-                "Cooldown": 0.7
+                "Damage": 600,
+                "Cooldown": 0.8
             },
             {
                 "Price": 30000,
                 "Range": 30,
-                "Damage": 1000,
-                "Cooldown": 0.7
+                "Damage": 800,
+                "Cooldown": 0.8
             }
         ]
     },
@@ -1002,19 +1002,19 @@
             {
                 "Price": 0,
                 "Range": 15,
-                "Damage": 500,
+                "Damage": 200,
                 "Cooldown": 1.5
             },
             {
                 "Price": 7000,
                 "Range": 18,
-                "Damage": 600,
+                "Damage": 400,
                 "Cooldown": 1.25
             },
             {
                 "Price": 10000,
                 "Range": 20,
-                "Damage": 800,
+                "Damage": 600,
                 "Cooldown": 1
             },
             {
@@ -1315,7 +1315,7 @@
             {
                 "Price": 0,
                 "Range": 20,
-                "Damage": 30,
+                "Damage": 40,
                 "Cooldown": 0.07,
                 "ChargeLength": 2.5,
                 "RechargeLength": 2,
@@ -1325,7 +1325,7 @@
             {
                 "Price": 30000,
                 "Range": 25,
-                "Damage": 40,
+                "Damage": 50,
                 "Cooldown": 0.07,
                 "ChargeLength": 2.5,
                 "RechargeLength": 2,
@@ -1335,7 +1335,7 @@
             {
                 "Price": 40000,
                 "Range": 28,
-                "Damage": 50,
+                "Damage": 60,
                 "Cooldown": 0.07,
                 "ChargeLength": 2.5,
                 "RechargeLength": 2,
@@ -1345,7 +1345,7 @@
             {
                 "Price": 50000,
                 "Range": 30,
-                "Damage": 60,
+                "Damage": 70,
                 "Cooldown": 0.07,
                 "ChargeLength": 2.5,
                 "RechargeLength": 2,
@@ -1355,7 +1355,7 @@
             {
                 "Price": 75000,
                 "Range": 35,
-                "Damage": 75,
+                "Damage": 80,
                 "Cooldown": 0.07,
                 "ChargeLength": 2.5,
                 "RechargeLength": 2,
@@ -2990,7 +2990,7 @@
         "Rarity": "Nightmare",
         "PlacePrice": 6000,
         "Offset": 0,
-        "Max": 3,
+        "Max": 2,
         "Passive": {"Name": "Virus", "Description": "Enemies hit by Circuit Breaker's attack take 7.5% more damage for 3 seconds (15% if shiny)"},
         "hitboxOffset": {
             "X": 0,
@@ -3001,7 +3001,7 @@
             {
                 "Price": 0,
                 "Range": 25,
-                "Damage": 450,
+                "Damage": 150,
                 "Cooldown": 0.7,
                 "Wither": 1.075,
                 "ShinyWither": 1.15,
@@ -3010,7 +3010,7 @@
             {
                 "Price": 8000,
                 "Range": 28,
-                "Damage": 600,
+                "Damage": 250,
                 "Cooldown": 0.6,
                 "Wither": 1.075,
                 "ShinyWither": 1.15,
@@ -3019,7 +3019,7 @@
             {
                 "Price": 10000,
                 "Range": 31,
-                "Damage": 800,
+                "Damage": 350,
                 "Cooldown": 0.5,
                 "Wither": 1.075,
                 "ShinyWither": 1.15,
@@ -3028,7 +3028,7 @@
             {
                 "Price": 12000,
                 "Range": 35,
-                "Damage": 1000,
+                "Damage": 450,
                 "Cooldown": 0.4,
                 "Wither": 1.075,
                 "ShinyWither": 1.15,
@@ -3041,7 +3041,7 @@
     "Image": "rbxassetid://18326604996",
     "Rarity": "Secret",
     "PlacePrice": 300,
-    "Max": 4,
+    "Max": 3,
     "hitboxOffset": {
       "X": 0,
       "Y": 0,
@@ -3052,25 +3052,25 @@
       {
         "Price": 0,
         "Range": 15,
-        "Damage": 325,
+        "Damage": 350,
         "Cooldown": 3
       },
       {
         "Price": 500,
         "Range": 18,
-        "Damage": 480,
+        "Damage": 500,
         "Cooldown": 3
       },
       {
         "Price": 800,
         "Range": 20,
-        "Damage": 550,
+        "Damage": 60,
         "Cooldown": 2.75
       },
       {
         "Price": 1200,
         "Range": 22,
-        "Damage": 625,
+        "Damage": 650,
         "Cooldown": 2.5
       }
     ]
