@@ -870,9 +870,9 @@
     ]
   },
   "Glock Freddy": {
-    "Type": "Rare",
+    "Type": "Single",
     "Image": "rbxassetid://72728907193129",
-    "Rarity": "Secret",
+    "Rarity": "Rare",
     "PlacePrice": 400,
     "Max": 8,
     "Offset": 0.3,
