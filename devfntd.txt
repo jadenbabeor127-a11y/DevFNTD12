@@ -3064,7 +3064,7 @@
       {
         "Price": 800,
         "Range": 20,
-        "Damage": 60,
+        "Damage": 550,
         "Cooldown": 2.75
       },
       {
