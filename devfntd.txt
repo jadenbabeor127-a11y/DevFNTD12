@@ -558,7 +558,7 @@
     "Image": "rbxassetid://130305997855902",
     "Rarity": "Secret",
     "PlacePrice": 11000,
-    "Max": 1,
+    "Max": 2,
     "Offset": 0.3,
     "hitboxOffset": {
       "X": 0,
