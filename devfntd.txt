@@ -554,7 +554,7 @@
     ]
   },
 "Fisherman Toy Bonnie": {
-    "Type": "Splash",
+    "Type": "Pierce",
     "Image": "rbxassetid://130305997855902",
     "Rarity": "Secret",
     "PlacePrice": 11000,
