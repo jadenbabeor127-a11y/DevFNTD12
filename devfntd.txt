@@ -81,7 +81,6 @@
       }
     ]
   },
-
   "Chica 2": {
     "Type": "Explosion",
     "Image": "rbxassetid://124363704325787",
