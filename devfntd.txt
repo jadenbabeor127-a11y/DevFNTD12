@@ -84,7 +84,7 @@
   "Chica 2": {
     "Type": "Explosion",
     "Image": "rbxassetid://124363704325787",
-    "Rarity": "Apex",
+    "Rarity": "Uncommon",
     "PlacePrice": 500,
     "Max": 8,
     "Offset": 0.3,
