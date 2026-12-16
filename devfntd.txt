@@ -1624,7 +1624,7 @@
         ]
     },
 "Fisherman Toy Bonnie": {
-    "Type": "AOE",
+    "Type": "Single",
     "Image": "rbxassetid://130305997855902",
     "Rarity": "Secret",
     "PlacePrice": 450,
@@ -1639,32 +1639,32 @@
       {
         "Price": 0,
         "Range": 14,
-        "Damage": 100,
-        "Cooldown": 2.5
+        "Damage": 150,
+        "Cooldown": 2
       },
       {
         "Price": 900,
         "Range": 16,
-        "Damage": 150,
-        "Cooldown": 2.5
+        "Damage": 200,
+        "Cooldown": 2
       },
       {
         "Price": 1300,
         "Range": 18,
-        "Damage": 200,
-        "Cooldown": 2.35
+        "Damage": 250,
+        "Cooldown": 1.75
       },
       {
         "Price": 1800,
         "Range": 20,
-        "Damage": 250,
-        "Cooldown": 2
+        "Damage": 300,
+        "Cooldown": 1.75
       },
       {
         "Price": 2400,
         "Range": 55,
-        "Damage": 300,
-        "Cooldown": 2
+        "Damage": 400,
+        "Cooldown": 1.5
       }
     ]
   },
