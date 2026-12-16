@@ -1623,6 +1623,46 @@
             }
         ]
     },
+  "Fisherman Toy Bonnie": {
+    "Type": "Explosion",
+    "Image": "rbxassetid://18326604996",
+    "Rarity": "Secret",
+    "PlacePrice": 450,
+    "Max": 3,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Offset": 0.5,
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 14,
+        "Damage": 100,
+        "Cooldown": 2.5
+      },
+      {
+        "Price": 600,
+        "Range": 16,
+        "Damage": 150,
+        "Cooldown": 2.5
+      },
+      {
+        "Price": 900,
+        "Range": 18,
+        "Damage": 200,
+        "Cooldown": 2.35
+      },
+      {
+        "Price": 1300,
+        "Range": 20,
+        "Damage": 250,
+        "Cooldown": 2.
+      }
+    ]
+  }
+}
   "Patriot Freddy": {
     "Type": "Explosion",
     "Image": "rbxassetid://18326604996",
