@@ -1659,10 +1659,9 @@
         "Range": 20,
         "Damage": 250,
         "Cooldown": 2.
-      }
-    ]
-  }
-}
+         }
+      ]
+   },
   "Patriot Freddy": {
     "Type": "Explosion",
     "Image": "rbxassetid://18326604996",
