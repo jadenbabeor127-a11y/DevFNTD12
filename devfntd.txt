@@ -16,7 +16,7 @@
         "Price": 0,
         "Range": 10,
         "Damage": 20,
-        "Cooldown": 1.01
+        "Cooldown": 1
       },
       {
         "Price": 500,
@@ -38,1371 +38,6 @@
       }
     ]
   },
-  "Rig": {
-    "Type": "Single",
-    "Image": "rbxassetid://16620053009",
-    "Rarity": "Uncommon",
-    "PlacePrice": 3000,
-    "Max": 8,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 200,
-        "Cooldown": 1.01
-      },
-      {
-        "Price": 500,
-        "Range": 12,
-        "Damage": 25,
-        "Cooldown": 1
-      },
-      {
-        "Price": 750,
-        "Range": 14,
-        "Damage": 30,
-        "Cooldown": 1
-      },
-      {
-        "Price": 1250,
-        "Range": 15,
-        "Damage": 40,
-        "Cooldown": 0.75
-      }
-    ]
-  },
-"Balloon Boy 2": {
-    "Type": "Support",
-    "Image": "rbxassetid://78997390191198",
-    "Rarity": "Secret",
-    "PlacePrice": 1000,
-    "NoEnemyAttack": true,
-    "Max": 2,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 15,
-        "Damage": 0,
-        "Cooldown": 1,
-        "RangeBoost": 1.14
-      },
-      {
-        "Price": 1000,
-        "Range": 15,
-        "Damage": 0,
-        "Cooldown": 1,
-        "RangeBoost": 1.22
-      },
-      {
-        "Price": 2000,
-        "Range": 15,
-        "Damage": 0,
-        "Cooldown": 1,
-        "RangeBoost": 1.26
-      },
-      {
-        "Price": 3000,
-        "Range": 15,
-        "Damage": 0,
-        "Cooldown": 1,
-        "RangeBoost": 1.28
-      }
-    ]
-  },
-  "Chica 2": {
-    "Type": "Explosion",
-    "Image": "rbxassetid://124363704325787",
-    "Rarity": "Uncommon",
-    "PlacePrice": 500,
-    "Max": 8,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 50,
-        "Cooldown": 2
-      },
-      {
-        "Price": 500,
-        "Range": 12,
-        "Damage": 60,
-        "Cooldown": 2
-      },
-      {
-        "Price": 750,
-        "Range": 14,
-        "Damage": 60,
-        "Cooldown": 1.80
-      },
-      {
-        "Price": 1250,
-        "Range": 15,
-        "Damage": 60,
-        "Cooldown": 1.5
-      }
-    ]
-  },
-"Party Glock Freddy": {
-    "Type": "Single",
-    "Image": "rbxassetid://71863236801558",
-    "Rarity": "Secret",
-    "PlacePrice": 400,
-    "Max": 3,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 200,
-        "Cooldown": 1.5
-      },
-      {
-        "Price": 700,
-        "Range": 12,
-        "Damage": 250,
-        "Cooldown": 1.4
-      },
-      {
-        "Price": 900,
-        "Range": 14,
-        "Damage": 300,
-        "Cooldown": 1.4
-      },
-      {
-        "Price": 1250,
-        "Range": 15,
-        "Damage": 400,
-        "Cooldown": 1.3
-      }
-    ]
-  },
-"CupCakes": {
-        "Type": "Farm",
-        "Image": "rbxassetid://136331187848927",
-        "Rarity": "Epic",
-        "PlacePrice": 800,
-        "Max": 3,
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "NoEnemyAttack": true,
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 15,
-                "Damage": 100,
-                "Cooldown": 4,
-                "Farm": 200
-            },
-            {
-                "Price": 1500,
-                "Range": 15,
-                "Damage": 100,
-                "Cooldown": 4,
-                "Farm": 300
-            },
-            {
-                "Price": 2000,
-                "Range": 15,
-                "Damage": 100,
-                "Cooldown": 4,
-                "Farm": 500
-            },
-            {
-                "Price": 3000,
-                "Range": 15,
-                "Damage": 100,
-                "Cooldown": 4,
-                "Farm": 800
-            }
-        ]
-    },
-"JJ": {
-    "Type": "Single",
-    "Image": "rbxassetid://136331187848927",
-    "Rarity": "Mythic",
-    "PlacePrice": 5000,
-    "Max": 8,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 350,
-        "Cooldown": 2
-      },
-      {
-        "Price": 7500,
-        "Range": 12,
-        "Damage": 400,
-        "Cooldown": 1.8
-      },
-      {
-        "Price": 10000,
-        "Range": 14,
-        "Damage": 450,
-        "Cooldown": 1.7
-      },
-      {
-        "Price": 15050,
-        "Range": 15,
-        "Damage": 500,
-        "Cooldown": 1.6
-      }
-    ]
-  },
-"Soul Dead Foxy": {
-    "Type": "Explosion",
-    "Image": "rbxassetid://125117878052387",
-    "Rarity": "Nightmare",
-    "PlacePrice": 14000,
-    "Max": 2,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 1500,
-        "Cooldown": 2.5
-      },
-      {
-        "Price": 2000,
-        "Range": 12,
-        "Damage": 2000,
-        "Cooldown": 2.0
-      },
-      {
-        "Price": 30000,
-        "Range": 14,
-        "Damage": 2500,
-        "Cooldown": 1.8
-      },
-      {
-        "Price": 35000,
-        "Range": 15,
-        "Damage": 3000,
-        "Cooldown": 1.5
-      }
-    ]
-  },
-"Toy Chica 2": {
-    "Type": "Single",
-    "Image": "rbxassetid://123693575720986",
-    "Rarity": "Mythic",
-    "PlacePrice": 5000,
-    "Max": 8,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 350,
-        "Cooldown": 2
-      },
-      {
-        "Price": 7500,
-        "Range": 12,
-        "Damage": 400,
-        "Cooldown": 1.8
-      },
-      {
-        "Price": 10000,
-        "Range": 14,
-        "Damage": 450,
-        "Cooldown": 1.7
-      },
-      {
-        "Price": 15050,
-        "Range": 15,
-        "Damage": 500,
-        "Cooldown": 1.6
-      }
-    ]
-  },
-"Soul Dead Freddy": {
-    "Type": "Single",
-    "Image": "rbxassetid://134171211588811",
-    "Rarity": "Epic",
-    "PlacePrice": 500,
-    "Max": 3,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 100,
-        "Cooldown": 2
-      },
-      {
-        "Price": 7500,
-        "Range": 12,
-        "Damage": 100,
-        "Cooldown": 1.8
-      },
-      {
-        "Price": 10000,
-        "Range": 14,
-        "Damage": 150,
-        "Cooldown": 1.7
-      },
-      {
-        "Price": 15050,
-        "Range": 15,
-        "Damage": 200,
-        "Cooldown": 1.6
-      }
-    ]
-  },
-"Withered Golden Freddy 2": {
-    "Type": "Single",
-    "Image": "rbxassetid://85622295112351",
-    "Rarity": "Nightmare",
-    "PlacePrice": 5000,
-    "Max": 8,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 350,
-        "Cooldown": 2
-      },
-      {
-        "Price": 7500,
-        "Range": 12,
-        "Damage": 400,
-        "Cooldown": 1.8
-      },
-      {
-        "Price": 10000,
-        "Range": 14,
-        "Damage": 450,
-        "Cooldown": 1.7
-      },
-      {
-        "Price": 15050,
-        "Range": 15,
-        "Damage": 500,
-        "Cooldown": 1.6
-      }
-    ]
-  },
-"Gunshoot Toy Freddy": {
-    "Type": "Single",
-    "Image": "rbxassetid://132318579217194",
-    "Rarity": "Mythic",
-    "PlacePrice": 5000,
-    "Max": 8,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 350,
-        "Cooldown": 2
-      },
-      {
-        "Price": 7500,
-        "Range": 12,
-        "Damage": 400,
-        "Cooldown": 1.8
-      },
-      {
-        "Price": 10000,
-        "Range": 14,
-        "Damage": 450,
-        "Cooldown": 1.7
-      },
-      {
-        "Price": 15050,
-        "Range": 15,
-        "Damage": 500,
-        "Cooldown": 1.6
-      }
-    ]
-  },
-"Endo Mangle": {
-    "Type": "Splash",
-    "Image": "rbxassetid://120664519041960",
-    "Rarity": "Secret",
-    "PlacePrice": 8000,
-    "Max": 3,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 350,
-        "Cooldown": 1.6
-      },
-      {
-        "Price": 10000,
-        "Range": 11,
-        "Damage": 450,
-        "Cooldown": 1.4
-      },
-      {
-        "Price": 12500,
-        "Range": 12,
-        "Damage": 550,
-        "Cooldown": 1.2
-      },
-      {
-        "Price": 15000,
-        "Range": 13,
-        "Damage": 700,
-        "Cooldown": 1
-      }
-    ]
-  },
-"Rock Toy Chica": {
-    "Type": "Single",
-    "Image": "rbxassetid://16620053009",
-    "Rarity": "Mythic",
-    "PlacePrice": 5000,
-    "Max": 8,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 350,
-        "Cooldown": 2
-      },
-      {
-        "Price": 7500,
-        "Range": 12,
-        "Damage": 400,
-        "Cooldown": 1.8
-      },
-      {
-        "Price": 10000,
-        "Range": 14,
-        "Damage": 450,
-        "Cooldown": 1.7
-      },
-      {
-        "Price": 15050,
-        "Range": 15,
-        "Damage": 500,
-        "Cooldown": 1.6
-      }
-    ]
-  },
-"Foxy 2": {
-    "Type": "Single",
-    "Image": "rbxassetid://92927255520889",
-    "Rarity": "Mythic",
-    "PlacePrice": 4000,
-    "Max": 2,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 75,
-        "Cooldown": 1.9
-      },
-      {
-        "Price": 6000,
-        "Range": 12,
-        "Damage": 100,
-        "Cooldown": 1.6
-      },
-      {
-        "Price": 8000,
-        "Range": 14,
-        "Damage": 125,
-        "Cooldown": 1.3
-      },
-      {
-        "Price": 10000,
-        "Range": 15,
-        "Damage": 150,
-        "Cooldown": 1
-      }
-    ]
-  },
-"Fisherman Toy Bonnie": {
-    "Type": "Pierce",
-    "Image": "rbxassetid://130305997855902",
-    "Rarity": "Secret",
-    "PlacePrice": 11000,
-    "Max": 1,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 15,
-        "Damage": 750,
-        "Cooldown": 1.50
-      },
-      {
-        "Price": 15500,
-        "Range": 18,
-        "Damage": 1000,
-        "Cooldown": 1.25
-      },
-      {
-        "Price": 20000,
-        "Range": 20,
-        "Damage": 1250,
-        "Cooldown": 0.9
-      },
-      {
-        "Price": 25000,
-        "Range": 23,
-        "Damage": 2000,
-        "Cooldown": 0.75
-      }
-    ]
-  },
-"Alic CHica": {
-    "Type": "Single",
-    "Image": "rbxassetid://103293290511915",
-    "Rarity": "Mythic",
-    "PlacePrice": 5000,
-    "Max": 8,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 350,
-        "Cooldown": 2
-      },
-      {
-        "Price": 7500,
-        "Range": 12,
-        "Damage": 400,
-        "Cooldown": 1.8
-      },
-      {
-        "Price": 10000,
-        "Range": 14,
-        "Damage": 450,
-        "Cooldown": 1.7
-      },
-      {
-        "Price": 15050,
-        "Range": 15,
-        "Damage": 500,
-        "Cooldown": 1.6
-      }
-    ]
-  },
-"Shadow List Freddy": {
-    "Type": "Pierce",
-    "Image": "rbxassetid://105745815537916",
-    "Rarity": "Secret",
-    "PlacePrice": 10000,
-    "Max": 2,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 400,
-        "Cooldown": 1.5
-      },
-      {
-        "Price": 15000,
-        "Range": 12,
-        "Damage": 600,
-        "Cooldown": 1.3
-      },
-      {
-        "Price": 19000,
-        "Range": 14,
-        "Damage": 800,
-        "Cooldown": 1
-      },
-      {
-        "Price": 25000,
-        "Range": 15,
-        "Damage": 1000,
-        "Cooldown": 0.75
-      }
-    ]
-  },
-"Endo 2": {
-    "Type": "Support",
-    "Image": "rbxassetid://136346109042474",
-    "Rarity": "Secret",
-    "PlacePrice": 1000,
-    "NoEnemyAttack": true,
-    "Max": 2,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 15,
-        "Damage": 0,
-        "Cooldown": 1,
-        "DamageBoost": 1.09
-      },
-      {
-        "Price": 1700,
-        "Range": 15,
-        "Damage": 0,
-        "Cooldown": 1,
-        "DamageBoost": 1.15
-      },
-      {
-        "Price": 2200,
-        "Range": 15,
-        "Damage": 0,
-        "Cooldown": 1,
-        "DamageBoost": 1.22
-      },
-      {
-        "Price": 2500,
-        "Range": 15,
-        "Damage": 0,
-        "Cooldown": 1,
-        "DamageBoost": 1.27
-      }
-    ]
-  },
-"Solid Toy Bonnie": {
-    "Type": "Continuous",
-    "Image": "rbxassetid://123671960902704",
-    "Rarity": "Secret",
-    "PlacePrice": 15000,
-    "Max": 2,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 20,
-        "Cooldown": 0.2
-      },
-      {
-        "Price": 17500,
-        "Range": 12,
-        "Damage": 30,
-        "Cooldown": 0.1
-      },
-      {
-        "Price": 20000,
-        "Range": 14,
-        "Damage": 40,
-        "Cooldown": 0.1
-      },
-      {
-        "Price": 30000,
-        "Range": 15,
-        "Damage": 50,
-        "Cooldown": 0.05
-      }
-    ]
-  },
-"Pistol Freddy": {
-    "Type": "Single",
-    "Image": "rbxassetid://16620053009",
-    "Rarity": "Mythic",
-    "PlacePrice": 5000,
-    "Max": 8,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 350,
-        "Cooldown": 2
-      },
-      {
-        "Price": 7500,
-        "Range": 12,
-        "Damage": 400,
-        "Cooldown": 1.8
-      },
-      {
-        "Price": 10000,
-        "Range": 14,
-        "Damage": 450,
-        "Cooldown": 1.7
-      },
-      {
-        "Price": 15050,
-        "Range": 15,
-        "Damage": 500,
-        "Cooldown": 1.6
-      }
-    ]
-  },
-"Bonnie 2": {
-    "Type": "Single",
-    "Image": "rbxassetid://136167474017397",
-    "Rarity": "Secret",
-    "PlacePrice": 30000,
-    "Max": 3,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 1000,
-        "Cooldown": 1.4
-      },
-      {
-        "Price": 17000,
-        "Range": 12,
-        "Damage": 1000,
-        "Cooldown": 1.1
-      },
-      {
-        "Price": 20000,
-        "Range": 14,
-        "Damage": 1500,
-        "Cooldown": 1.1
-      },
-      {
-        "Price": 30000,
-        "Range": 15,
-        "Damage": 2000,
-        "Cooldown": 1
-      }
-    ]
-  },
-"Rock Toy Bonnie": {
-    "Type": "Single",
-    "Image": "rbxassetid://16620053009",
-    "Rarity": "Mythic",
-    "PlacePrice": 5000,
-    "Max": 8,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 350,
-        "Cooldown": 2
-      },
-      {
-        "Price": 7500,
-        "Range": 12,
-        "Damage": 400,
-        "Cooldown": 1.8
-      },
-      {
-        "Price": 10000,
-        "Range": 14,
-        "Damage": 450,
-        "Cooldown": 1.7
-      },
-      {
-        "Price": 15050,
-        "Range": 15,
-        "Damage": 500,
-        "Cooldown": 1.6
-      }
-    ]
-  },
-  "Glock Freddy": {
-    "Type": "Single",
-    "Image": "rbxassetid://72728907193129",
-    "Rarity": "Rare",
-    "PlacePrice": 400,
-    "Max": 2,
-    "Offset": 0.3,
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 10,
-        "Damage": 60,
-        "Cooldown": 1.01
-      },
-      {
-        "Price": 600,
-        "Range": 12,
-        "Damage": 90,
-        "Cooldown": 1
-      },
-      {
-        "Price": 850,
-        "Range": 14,
-        "Damage": 100,
-        "Cooldown": 1
-      },
-      {
-        "Price": 1550,
-        "Range": 15,
-        "Damage": 100,
-        "Cooldown": 0.75
-      }
-    ]
-  },
-    "Upgraded Bonnie": {
-        "Type": "Continuous",
-        "Image": "rbxassetid://76006977041371",
-        "Rarity": "Mythic",
-        "PlacePrice": 10000,
-        "Offset": 0,
-        "Max": 2,
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 18,
-                "Damage": 20,
-                "Cooldown": 0.05
-            },
-            {
-                "Price": 15000,
-                "Range": 20,
-                "Damage": 25,
-                "Cooldown": 0.05
-            },
-            {
-                "Price": 25000,
-                "Range": 23,
-                "Damage": 30,
-                "Cooldown": 0.05
-            },
-            {
-                "Price": 35000,
-                "Range": 26,
-                "Damage": 35,
-                "Cooldown": 0.05
-            }
-        ]
-    },
-"Tuned Mangle": {
-        "Type": "Splash",
-        "Image": "rbxassetid://139180573868562",
-        "Rarity": "Secret",
-        "PlacePrice": 15000,
-        "Offset": 0,
-        "Max": 1,
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 20,
-                "Damage": 150,
-                "Cooldown": 0.9
-            },
-            {
-                "Price": 20000,
-                "Range": 23,
-                "Damage": 250,
-                "Cooldown": 0.9
-            },
-            {
-                "Price": 25000,
-                "Range": 26,
-                "Damage": 350,
-                "Cooldown": 0.8
-            },
-            {
-                "Price": 30000,
-                "Range": 30,
-                "Damage": 450,
-                "Cooldown": 0.8
-            }
-        ]
-    },
-"Haunted Golden Freddy": {
-        "Type": "Single",
-        "Image": "rbxassetid://113183024632182",
-        "Rarity": "Mythic",
-        "PlacePrice": 4000,
-        "Offset": -2,
-        "Max": 2,
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 15,
-                "Damage": 100,
-                "Cooldown": 1.5
-            },
-            {
-                "Price": 7000,
-                "Range": 18,
-                "Damage": 200,
-                "Cooldown": 1.25
-            },
-            {
-                "Price": 10000,
-                "Range": 20,
-                "Damage": 400,
-                "Cooldown": 1
-            },
-            {
-                "Price": 15000,
-                "Range": 20,
-                "Damage": 600,
-                "Cooldown": 1
-            }
-        ]
-    },
-"Baker Chica": {
-        "Type": "Single",
-        "Image": "rbxassetid://107530099452850",
-        "Rarity": "Uncommon",
-        "PlacePrice": 500,
-        "Offset": 0,
-        "Max": 3,
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 10,
-                "Damage": 100,
-                "Cooldown": 2
-            },
-            {
-                "Price": 800,
-                "Range": 10,
-                "Damage": 120,
-                "Cooldown": 2
-            },
-            {
-                "Price": 1200,
-                "Range": 12,
-                "Damage": 120,
-                "Cooldown": 2
-            },
-            {
-                "Price": 1500,
-                "Range": 14,
-                "Damage": 120,
-                "Cooldown": 1.5
-            }
-        ]
-    },
-"Cutlass Foxy": {
-        "Type": "Single",
-        "Image": "rbxassetid://99151054438999",
-        "Rarity": "Rare",
-        "PlacePrice": 600,
-        "Offset": 0,
-        "Max": 3,
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 7,
-                "Damage": 120,
-                "Cooldown": 1
-            },
-            {
-                "Price": 800,
-                "Range": 8,
-                "Damage": 160,
-                "Cooldown": 1
-            },
-            {
-                "Price": 1200,
-                "Range": 9,
-                "Damage": 200,
-                "Cooldown": 1
-            },
-            {
-                "Price": 2000,
-                "Range": 10,
-                "Damage": 200,
-                "Cooldown": 0.75
-            }
-        ]
-    },
-"Cool Toy Bonnie": {
-        "Type": "Single",
-        "Image": "rbxassetid://102583887192750",
-        "Rarity": "Epic",
-        "PlacePrice": 750,
-        "Offset": 0,
-        "Max": 3,
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-       "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 12,
-                "Damage": 160,
-                "Cooldown": 1
-            },
-            {
-                "Price": 1600,
-                "Range": 15,
-                "Damage": 200,
-                "Cooldown": 1
-            },
-            {
-                "Price": 2000,
-                "Range": 18,
-                "Damage": 240,
-                "Cooldown": 1
-            },
-            {
-                "Price": 3000,
-                "Range": 20,
-                "Damage": 300,
-                "Cooldown": 0.75
-            }
-        ]
-    },
-"Demolition Toy Chica": {
-        "Type": "Splash",
-        "Image": "rbxassetid://117417835066117",
-        "Rarity": "Epic",
-        "PlacePrice": 1250,
-        "Offset": 0,
-        "Max": 2,
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 12,
-                "Damage": 400,
-                "Cooldown": 3
-            },
-            {
-                "Price": 2500,
-                "Range": 15,
-                "Damage": 500,
-                "Cooldown": 3
-            },
-            {
-                "Price": 4000,
-                "Range": 15,
-                "Damage": 600,
-                "Cooldown": 2
-            },
-            {
-                "Price": 6000,
-                "Range": 17,
-                "Damage": 600,
-                "Cooldown": 1.5
-            }
-        ]
-    },
-"Reinforced Freddy": {
-        "Type": "Single",
-        "Image": "rbxassetid://120373540270181",
-        "Rarity": "Uncommon",
-        "PlacePrice": 300,
-        "Offset": 0,
-        "Max": 5,
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 10,
-                "Damage": 80,
-                "Cooldown": 1
-            },
-            {
-                "Price": 500,
-                "Range": 12,
-                "Damage": 100,
-                "Cooldown": 1
-            },
-            {
-                "Price": 750,
-                "Range": 14,
-                "Damage": 120,
-                "Cooldown": 1
-            },
-            {
-                "Price": 1250,
-                "Range": 15,
-                "Damage": 120,
-                "Cooldown": 0.75
-            }
-        ]
-    },
-"Baker Chica": {
-        "Type": "Single",
-        "Image": "rbxassetid://107530099452850",
-        "Rarity": "Uncommon",
-        "PlacePrice": 500,
-        "Offset": 0,
-        "Max": 3,
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 10,
-                "Damage": 100,
-                "Cooldown": 2
-            },
-            {
-                "Price": 800,
-                "Range": 10,
-                "Damage": 120,
-                "Cooldown": 2
-            },
-            {
-                "Price": 1200,
-                "Range": 12,
-                "Damage": 120,
-                "Cooldown": 2
-            },
-            {
-                "Price": 1500,
-                "Range": 14,
-                "Damage": 120,
-                "Cooldown": 1.5
-            }
-        ]
-    },
-"Dino Withered Chica": {
-        "Type": "Single",
-        "Image": "rbxassetid://131013206661426",
-        "Rarity": "Epic",
-        "PlacePrice": 500,
-        "Offset": 0,
-        "Max": 3,
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 15,
-                "Damage": 150,
-                "Cooldown": 1
-            },
-            {
-                "Price": 600,
-                "Range": 16,
-                "Damage": 200,
-                "Cooldown": 1
-            },
-            {
-                "Price": 800,
-                "Range": 17,
-                "Damage": 225,
-                "Cooldown": 1
-            },
-            {
-                "Price": 1000,
-                "Range": 20,
-                "Damage": 250,
-                "Cooldown": 1
-            }
-        ]
-    },
-"Abyssal Foxy": {
-        "Type": "Continuous Slow",
-        "Image": "rbxassetid://18578478327",
-        "Rarity": "Secret",
-        "PlacePrice": 15000,
-        "Max": 2,
-        "Passive": {"Name": "Slow", "Description": "Main Attack slows enemies by 30%. During charge state enemies are slowed by 30%"},
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "Offset": 0.1,
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 20,
-                "Damage": 40,
-                "Cooldown": 0.07,
-                "ChargeLength": 2.5,
-                "RechargeLength": 2,
-                "Slow": 0.7,
-                "SlowTime": 1
-            },
-            {
-                "Price": 30000,
-                "Range": 25,
-                "Damage": 50,
-                "Cooldown": 0.07,
-                "ChargeLength": 2.5,
-                "RechargeLength": 2,
-                "Slow": 0.7,
-                "SlowTime": 1
-            },
-            {
-                "Price": 40000,
-                "Range": 28,
-                "Damage": 60,
-                "Cooldown": 0.07,
-                "ChargeLength": 2.5,
-                "RechargeLength": 2,
-                "Slow": 0.7,
-                "SlowTime": 1
-            },
-            {
-                "Price": 50000,
-                "Range": 30,
-                "Damage": 70,
-                "Cooldown": 0.07,
-                "ChargeLength": 2.5,
-                "RechargeLength": 2,
-                "Slow": 0.7,
-                "SlowTime": 1
-            },
-            {
-                "Price": 75000,
-                "Range": 35,
-                "Damage": 80,
-                "Cooldown": 0.07,
-                "ChargeLength": 2.5,
-                "RechargeLength": 2,
-                "Slow": 0.7,
-                "SlowTime": 1
-            }
-        ]
-    },
 "Party Chica": {
         "Type": "Splash",
         "Image": "rbxassetid://103160362573950",
@@ -1425,59 +60,20 @@
             {
                 "Price": 700,
                 "Range": 16,
-                "Damage": 50,
+                "Damage": 17,
                 "Cooldown": 0.45
             },
             {
                 "Price": 800,
                 "Range": 17,
-                "Damage": 60,
+                "Damage": 18,
                 "Cooldown": 0.4
             },
             {
                 "Price": 1000,
                 "Range": 20,
-                "Damage": 75,
+                "Damage": 20,
                 "Cooldown": 0.4
-            }
-        ]
-    },
-"Turkey Chica": {
-        "Type": "Explosion",
-        "Image": "rbxassetid://123566282779161",
-        "Rarity": "Secret",
-        "PlacePrice": 5000,
-        "Offset": 0.9,
-        "Max": 2,
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 15,
-                "Damage": 4000,
-                "Cooldown": 4
-            },
-            {
-                "Price": 7500,
-                "Range": 16,
-                "Damage": 5000,
-                "Cooldown": 3.5
-            },
-            {
-                "Price": 10000,
-                "Range": 17,
-                "Damage": 6000,
-                "Cooldown": 3
-            },
-            {
-                "Price": 15000,
-                "Range": 20,
-                "Damage": 7000,
-                "Cooldown": 2.8
             }
         ]
     },
@@ -1497,26 +93,26 @@
             {
                 "Price": 0,
                 "Range": 15,
-                "Damage": 40,
-                "Cooldown": 1
+                "Damage": 20,
+                "Cooldown": 0.8
             },
             {
                 "Price": 2000,
                 "Range": 17,
-                "Damage": 50,
-                "Cooldown": 0.85
+                "Damage": 25,
+                "Cooldown": 0.7
             },
             {
                 "Price": 2500,
                 "Range": 18,
-                "Damage": 60,
-                "Cooldown": 0.65
+                "Damage": 30,
+                "Cooldown": 0.6
             },
             {
                 "Price": 3000,
                 "Range": 20,
-                "Damage": 80,
-                "Cooldown": 0.55
+                "Damage": 35,
+                "Cooldown": 0.45
             }
         ]
     },
@@ -1526,7 +122,7 @@
         "Rarity": "Nightmare",
         "PlacePrice": 20000,
         "Offset": 0.7,
-        "Max": 2,
+        "Max": 3,
         "hitboxOffset": {
             "X": 0,
             "Y": 0,
@@ -1537,73 +133,25 @@
                 "Price": 0,
                 "Range": 30,
                 "Damage": 4000,
-                "Cooldown": 3
+                "Cooldown": 4
             },
             {
                 "Price": 25000,
                 "Range": 33,
                 "Damage": 4750,
-                "Cooldown": 2.75
+                "Cooldown": 4
             },
             {
                 "Price": 30000,
                 "Range": 36,
                 "Damage": 5500,
-                "Cooldown": 2.5
+                "Cooldown": 4
             },
             {
                 "Price": 40000,
                 "Range": 40,
                 "Damage": 6500,
-                "Cooldown": 2.6
-            }
-        ]
-    },
-"Witch Toy Chica": {
-        "Type": "Poison",
-        "Image": "rbxassetid://18363391561",
-        "Rarity": "Secret",
-        "PlacePrice": 500,
-        "Max": 3,
-        "Passive": {"Name": "Lethal Potions", "Description": "Deals 75% damage in poison over 3 seconds"},
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "Offset": -0.4,
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 15,
-                "Damage": 200,
-                "Cooldown": 3.5,
-                "Poison": 200,
-                "PoisonLength": 2
-            },
-            {
-                "Price": 800,
-                "Range": 17,
-                "Damage": 300,
-                "Cooldown": 3,
-                "Poison": 400,
-                "PoisonLength": 3
-            },
-            {
-                "Price": 1000,
-                "Range": 20,
-                "Damage": 250,
-                "Cooldown": 2.5,
-                "Poison": 600,
-                "PoisonLength": 3
-            },
-            {
-                "Price": 1200,
-                "Range": 25,
-                "Damage": 300,
-                "Cooldown": 2,
-                "Poison": 800,
-                "PoisonLength": 3
+                "Cooldown": 4
             }
         ]
     },
@@ -1623,25 +171,25 @@
             {
                 "Price": 0,
                 "Range": 18,
-                "Damage": 20,
+                "Damage": 10,
                 "Cooldown": 0.05
             },
             {
                 "Price": 15000,
                 "Range": 20,
-                "Damage": 30,
+                "Damage": 15,
                 "Cooldown": 0.05
             },
             {
                 "Price": 25000,
                 "Range": 23,
-                "Damage": 40,
+                "Damage": 20,
                 "Cooldown": 0.05
             },
             {
                 "Price": 35000,
                 "Range": 26,
-                "Damage": 50,
+                "Damage": 25,
                 "Cooldown": 0.05
             }
         ]
@@ -1698,26 +246,26 @@
     "Upgrades": [
       {
         "Price": 0,
-        "Range": 20,
-        "Damage": 100,
+        "Range": 10,
+        "Damage": 15,
         "Cooldown": 0.05
       },
       {
         "Price": 30000,
-        "Range": 25,
-        "Damage": 120,
+        "Range": 14,
+        "Damage": 20,
         "Cooldown": 0.05
       },
       {
         "Price": 40000,
-        "Range": 25,
-        "Damage": 140,
+        "Range": 18,
+        "Damage": 30,
         "Cooldown": 0.05
       },
       {
         "Price": 50000,
-        "Range": 30,
-        "Damage": 160,
+        "Range": 20,
+        "Damage": 40,
         "Cooldown": 0.05
       }
     ]
@@ -1803,7 +351,7 @@
         "Type": "AOE",
         "Image": "rbxassetid://112659672284119",
         "Rarity": "Nightmare",
-        "PlacePrice": 50000,
+        "PlacePrice": 100000,
         "Offset": 0,
         "Max": 2,
         "hitboxOffset": {
@@ -1819,31 +367,31 @@
                 "Cooldown": 3.5
             },
             {
-                "Price": 60000,
+                "Price": 110000,
                 "Range": 26,
                 "Damage": 7500,
                 "Cooldown": 3
             },
             {
-                "Price": 70000,
+                "Price": 125000,
                 "Range": 27,
                 "Damage": 10000,
                 "Cooldown": 3
             },
             {
-                "Price": 80000,
+                "Price": 150000,
                 "Range": 28,
                 "Damage": 12500,
                 "Cooldown": 3
             },
             {
-                "Price": 90000,
+                "Price": 200000,
                 "Range": 29,
                 "Damage": 15000,
                 "Cooldown": 3
             },
             {
-                "Price": 100000,
+                "Price": 250000,
                 "Range": 32,
                 "Damage": 17500,
                 "Cooldown": 3
@@ -2296,28 +844,28 @@
                 "Range": 15,
                 "Damage": 100,
                 "Cooldown": 4,
-                "Farm": 100
+                "Farm": 50
             },
             {
                 "Price": 1500,
                 "Range": 15,
                 "Damage": 100,
                 "Cooldown": 4,
-                "Farm": 200
+                "Farm": 100
             },
             {
                 "Price": 2000,
                 "Range": 15,
                 "Damage": 100,
                 "Cooldown": 4,
-                "Farm": 400
+                "Farm": 200
             },
             {
                 "Price": 3000,
                 "Range": 15,
                 "Damage": 100,
                 "Cooldown": 4,
-                "Farm": 600
+                "Farm": 300
             }
         ]
     },
@@ -2336,26 +884,26 @@
       {
         "Price": 0,
         "Range": 20,
-        "Damage": 250,
-        "Cooldown": 0.9
+        "Damage": 300,
+        "Cooldown": 1.5
       },
       {
         "Price": 4000,
         "Range": 25,
-        "Damage": 350,
-        "Cooldown": 0.8
+        "Damage": 420,
+        "Cooldown": 1.25
       },
       {
         "Price": 6000,
         "Range": 30,
-        "Damage": 375,
-        "Cooldown": 0.7
+        "Damage": 550,
+        "Cooldown": 1.25
       },
       {
         "Price": 9000,
         "Range": 35,
-        "Damage": 425,
-        "Cooldown": 0.6
+        "Damage": 750,
+        "Cooldown": 1
       }
     ]
   },
@@ -2375,25 +923,25 @@
       {
         "Price": 0,
         "Range": 15,
-        "Damage": 75,
+        "Damage": 30,
         "Cooldown": 0.3
       },
       {
         "Price": 1200,
         "Range": 18,
-        "Damage": 82,
+        "Damage": 35,
         "Cooldown": 0.3
       },
       {
         "Price": 1600,
         "Range": 22,
-        "Damage": 105,
+        "Damage": 45,
         "Cooldown": 0.3
       },
       {
         "Price": 2200,
         "Range": 25,
-        "Damage": 150,
+        "Damage": 60,
         "Cooldown": 0.3
       }
     ]
@@ -2451,27 +999,27 @@
     "Upgrades": [
       {
         "Price": 0,
-        "Range": 20,
-        "Damage": 60,
-        "Cooldown": 0.45
+        "Range": 15,
+        "Damage": 5,
+        "Cooldown": 0.75
       },
       {
         "Price": 800,
-        "Range": 22,
-        "Damage": 70,
-        "Cooldown": 0.45
+        "Range": 18,
+        "Damage": 7,
+        "Cooldown": 0.75
       },
       {
         "Price": 1200,
-        "Range": 25,
-        "Damage": 80,
-        "Cooldown": 0.45
+        "Range": 20,
+        "Damage": 10,
+        "Cooldown": 0.75
       },
       {
         "Price": 1600,
-        "Range": 30,
-        "Damage": 90,
-        "Cooldown": 0.45
+        "Range": 20,
+        "Damage": 15,
+        "Cooldown": 0.75
       }
     ]
   },
@@ -2490,27 +1038,27 @@
     "Upgrades": [
       {
         "Price": 0,
-        "Range": 25,
-        "Damage": 1250,
-        "Cooldown": 3
+        "Range": 15,
+        "Damage": 400,
+        "Cooldown": 2
       },
       {
         "Price": 20000,
-        "Range": 25,
-        "Damage": 1500,
-        "Cooldown": 3
+        "Range": 17,
+        "Damage": 700,
+        "Cooldown": 2
       },
       {
         "Price": 25000,
-        "Range": 30,
-        "Damage": 2450,
-        "Cooldown": 2.5
+        "Range": 19,
+        "Damage": 1000,
+        "Cooldown": 2
       },
       {
         "Price": 30000,
-        "Range": 35,
-        "Damage": 3500,
-        "Cooldown": 2
+        "Range": 21,
+        "Damage": 1200,
+        "Cooldown": 1.5
       }
     ]
   },
@@ -2912,26 +1460,26 @@
       {
         "Price": 0,
         "Range": 30,
-        "Damage": 500,
-        "Cooldown": 4
+        "Damage": 1000,
+        "Cooldown": 7
       },
       {
         "Price": 15000,
         "Range": 35,
-        "Damage": 600,
-        "Cooldown": 4
+        "Damage": 1200,
+        "Cooldown": 6
       },
       {
         "Price": 20000,
         "Range": 40,
-        "Damage": 700,
-        "Cooldown": 3.5
+        "Damage": 1400,
+        "Cooldown": 5.5
       },
       {
         "Price": 25000,
         "Range": 45,
-        "Damage": 800,
-        "Cooldown": 3
+        "Damage": 1400,
+        "Cooldown": 5
       }
     ]
   },
@@ -2953,28 +1501,28 @@
         "Range": 15,
         "Damage": 0,
         "Cooldown": 1,
-        "DamageBoost": 1.07
+        "DamageBoost": 1.06
       },
       {
         "Price": 1700,
         "Range": 15,
         "Damage": 0,
         "Cooldown": 1,
-        "DamageBoost": 1.13
+        "DamageBoost": 1.12
       },
       {
         "Price": 2200,
         "Range": 15,
         "Damage": 0,
         "Cooldown": 1,
-        "DamageBoost": 1.19
+        "DamageBoost": 1.18
       },
       {
         "Price": 2500,
         "Range": 15,
         "Damage": 0,
         "Cooldown": 1,
-        "DamageBoost": 1.25
+        "DamageBoost": 1.24
       }
     ]
   },
@@ -2994,30 +1542,30 @@
       {
         "Price": 0,
         "Range": 15,
-        "Damage": 50,
-        "Cooldown": 0.45
+        "Damage": 25,
+        "Cooldown": 0.5
       },
       {
         "Price": 800,
         "Range": 18,
-        "Damage": 75,
-        "Cooldown": 0.35
+        "Damage": 35,
+        "Cooldown": 0.4
       },
       {
         "Price": 1400,
         "Range": 20,
-        "Damage": 90,
-        "Cooldown": 0.35
+        "Damage": 40,
+        "Cooldown": 0.3
       },
       {
         "Price": 2000,
         "Range": 22,
-        "Damage": 95,
-        "Cooldown": 0.32
+        "Damage": 50,
+        "Cooldown": 0.3
       },
       {
         "Price": 2500,
-        "Range": 25,
+        "Range": 55,
         "Damage": 100,
         "Cooldown": 0.30
       }
@@ -3040,8 +1588,8 @@
             {
                 "Price": 0,
                 "Range": 25,
-                "Damage": 150,
-                "Cooldown": 0.7,
+                "Damage": 300,
+                "Cooldown": 1,
                 "Wither": 1.075,
                 "ShinyWither": 1.15,
                 "WitherTime": 1
@@ -3049,8 +1597,8 @@
             {
                 "Price": 8000,
                 "Range": 28,
-                "Damage": 250,
-                "Cooldown": 0.6,
+                "Damage": 450,
+                "Cooldown": 1,
                 "Wither": 1.075,
                 "ShinyWither": 1.15,
                 "WitherTime": 1
@@ -3058,8 +1606,8 @@
             {
                 "Price": 10000,
                 "Range": 31,
-                "Damage": 350,
-                "Cooldown": 0.5,
+                "Damage": 500,
+                "Cooldown": 1,
                 "Wither": 1.075,
                 "ShinyWither": 1.15,
                 "WitherTime": 1
@@ -3067,8 +1615,8 @@
             {
                 "Price": 12000,
                 "Range": 35,
-                "Damage": 450,
-                "Cooldown": 0.4,
+                "Damage": 600,
+                "Cooldown": 1,
                 "Wither": 1.075,
                 "ShinyWither": 1.15,
                 "WitherTime": 1
@@ -3091,25 +1639,25 @@
       {
         "Price": 0,
         "Range": 15,
-        "Damage": 350,
+        "Damage": 100,
         "Cooldown": 3
       },
       {
         "Price": 500,
         "Range": 18,
-        "Damage": 500,
+        "Damage": 150,
         "Cooldown": 3
       },
       {
         "Price": 800,
         "Range": 20,
-        "Damage": 550,
+        "Damage": 200,
         "Cooldown": 2.75
       },
       {
         "Price": 1200,
         "Range": 22,
-        "Damage": 650,
+        "Damage": 250,
         "Cooldown": 2.5
       }
     ]
