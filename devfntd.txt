@@ -1624,7 +1624,7 @@
         ]
     },
 "Fisherman Toy Bonnie": {
-    "Type": "Single",
+    "Type": "Pierce",
     "Image": "rbxassetid://130305997855902",
     "Rarity": "Secret",
     "PlacePrice": 450,
@@ -1639,31 +1639,31 @@
       {
         "Price": 0,
         "Range": 14,
-        "Damage": 150,
+        "Damage": 125,
         "Cooldown": 2
       },
       {
         "Price": 900,
         "Range": 16,
-        "Damage": 200,
+        "Damage": 150,
         "Cooldown": 2
       },
       {
         "Price": 1300,
         "Range": 18,
-        "Damage": 250,
+        "Damage": 150,
         "Cooldown": 1.75
       },
       {
         "Price": 1800,
         "Range": 20,
-        "Damage": 300,
+        "Damage": 200,
         "Cooldown": 1.75
       },
       {
         "Price": 2400,
         "Range": 55,
-        "Damage": 400,
+        "Damage": 200,
         "Cooldown": 1.5
       }
     ]
