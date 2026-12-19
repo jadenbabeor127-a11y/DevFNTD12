@@ -41,7 +41,7 @@
   "Withered Golden Freddy 2": {
     "Type": "Single",
     "Image": "rbxassetid://85622295112351",
-    "Rarity": "Mythic",
+    "Rarity": "Secret",
     "PlacePrice": 5000,
     "Max": 8,
     "Offset": 0.3,
